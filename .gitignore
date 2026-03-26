@@ -1,0 +1,13 @@
+*.pdf
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+results/*
+
+config/instances/*
+config/algorithms/*
+!config/instances/*.example
+!config/algorithms/*.example

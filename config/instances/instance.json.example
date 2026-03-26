@@ -1,0 +1,12 @@
+{
+  "name": "example_instance",
+  "dimension": 5,
+  "metric": "euclidean_2d",
+  "coordinates": [
+    [100.0, 200.0],
+    [300.0, 400.0],
+    [500.0, 100.0],
+    [200.0, 500.0],
+    [400.0, 300.0]
+  ]
+}
